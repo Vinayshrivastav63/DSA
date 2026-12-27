@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/Vinayshrivastav63/DSA/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/Vinayshrivastav63/DSA/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Vinayshrivastav63/DSA/tree/master/0054-spiral-matrix) |
+| [0055-jump-game](https://github.com/Vinayshrivastav63/DSA/tree/master/0055-jump-game) |
 | [0059-spiral-matrix-ii](https://github.com/Vinayshrivastav63/DSA/tree/master/0059-spiral-matrix-ii) |
 | [0066-plus-one](https://github.com/Vinayshrivastav63/DSA/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/Vinayshrivastav63/DSA/tree/master/0073-set-matrix-zeroes) |
@@ -227,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Vinayshrivastav63/DSA/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/Vinayshrivastav63/DSA/tree/master/0055-jump-game) |
 | [0409-longest-palindrome](https://github.com/Vinayshrivastav63/DSA/tree/master/0409-longest-palindrome) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Vinayshrivastav63/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Vinayshrivastav63/DSA/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -325,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Vinayshrivastav63/DSA/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Vinayshrivastav63/DSA/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/Vinayshrivastav63/DSA/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/Vinayshrivastav63/DSA/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/Vinayshrivastav63/DSA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Vinayshrivastav63/DSA/tree/master/0119-pascals-triangle-ii) |
