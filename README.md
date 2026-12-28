@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/Vinayshrivastav63/DSA/tree/master/0238-product-of-array-except-self) |
 | [0260-single-number-iii](https://github.com/Vinayshrivastav63/DSA/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/Vinayshrivastav63/DSA/tree/master/0268-missing-number) |
+| [0274-h-index](https://github.com/Vinayshrivastav63/DSA/tree/master/0274-h-index) |
 | [0283-move-zeroes](https://github.com/Vinayshrivastav63/DSA/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/Vinayshrivastav63/DSA/tree/master/0303-range-sum-query-immutable) |
 | [0347-top-k-frequent-elements](https://github.com/Vinayshrivastav63/DSA/tree/master/0347-top-k-frequent-elements) |
@@ -250,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Vinayshrivastav63/DSA/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Vinayshrivastav63/DSA/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Vinayshrivastav63/DSA/tree/master/0268-missing-number) |
+| [0274-h-index](https://github.com/Vinayshrivastav63/DSA/tree/master/0274-h-index) |
 | [0347-top-k-frequent-elements](https://github.com/Vinayshrivastav63/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Vinayshrivastav63/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Vinayshrivastav63/DSA/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -607,4 +609,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/Vinayshrivastav63/DSA/tree/master/1913-maximum-product-difference-between-two-pairs) |
+## Counting Sort
+|  |
+| ------- |
+| [0274-h-index](https://github.com/Vinayshrivastav63/DSA/tree/master/0274-h-index) |
 <!---LeetCode Topics End-->
