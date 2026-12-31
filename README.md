@@ -465,6 +465,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/Vinayshrivastav63/DSA/tree/master/0743-network-delay-time) |
+| [1791-find-center-of-star-graph](https://github.com/Vinayshrivastav63/DSA/tree/master/1791-find-center-of-star-graph) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
